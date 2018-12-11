@@ -1,3 +1,2 @@
 1. Launch roborio
-
-2. Build WPILib using eclipse
+2. In eclipse, open robot.java and click `run>run as>wpilib`
